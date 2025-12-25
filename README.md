@@ -15,7 +15,7 @@ Users can switch between themes by clicking a button.
 - JavaScript
 
 ## Live Demo
-https://asad-developer66.github.io/dark-light-theme-toggle/
+https://dark-light-project.netlify.app/
 
 ## GitHub Repository
 https://github.com/asad-developer66/dark-light-theme-toggle
